@@ -1,9 +1,9 @@
 <script setup>
-import Header from './Components/      Header.vue'
+import Header from './Components/Header.vue'
+import Hero from './Components/Hero.vue'
 </script>
 
 <template>
-<Header />
+  <Header />
+  <Hero />
 </template>
-
-<style scoped></style>
